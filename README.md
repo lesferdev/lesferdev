@@ -5,7 +5,7 @@ AI Technical Lead at ALTEN Maroc, in Rabat. I design and build AI systems end to
 **Now**
 
 - Leading an AI coach for about 3,000 project-control consultants: cited answers from the firm's methodology, an agent that says "I don't know" when the documents don't support an answer, and an evaluation where business reviewers have the last word.
-- Writing [Building Reliable AI Over Company Knowledge](https://lesfer.dev/academy/reliable-ai-company-knowledge), a free course that builds a document assistant one gap at a time, with [companion code](https://github.com/lesferdev/lesfer-ma-atlas-bikes-rag) tagged article by article.
+- Writing [Building Reliable AI Over Company Knowledge](https://lesfer.dev/academy/reliable-ai-company-knowledge), a free course that builds a document assistant one gap at a time, with [companion code](https://github.com/lesfer-academy/atlas-bikes-rag) tagged article by article.
 
 **Selected work**
 
