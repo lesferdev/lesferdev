@@ -20,12 +20,12 @@ Client work stays private. The [About page](https://lesfer.dev/about) tells the 
 
 **Latest writing**
 
-<!-- BLOG-POST-LIST:START -->- [Choosing Your System](https://lesfer.dev/academy/reliable-ai-company-knowledge/choosing-your-system)
+<!-- BLOG-POST-LIST:START -->
+- [Choosing Your System](https://lesfer.dev/academy/reliable-ai-company-knowledge/choosing-your-system)
 - [When the Model Should Read Whole Documents](https://lesfer.dev/academy/reliable-ai-company-knowledge/when-the-model-should-read-whole-documents)
 - [When the Next Step Depends on What You Find](https://lesfer.dev/academy/reliable-ai-company-knowledge/when-the-next-step-depends-on-what-you-find)
 - [When the Answer Spans Documents](https://lesfer.dev/academy/reliable-ai-company-knowledge/when-the-answer-spans-documents)
-- [When the Answer Must Be Calculated](https://lesfer.dev/academy/reliable-ai-company-knowledge/when-the-answer-must-be-calculated)
-<!-- BLOG-POST-LIST:END -->
+- [When the Answer Must Be Calculated](https://lesfer.dev/academy/reliable-ai-company-knowledge/when-the-answer-must-be-calculated)<!-- BLOG-POST-LIST:END -->
 
 **Stack I reach for:** Python, FastAPI, Pydantic AI, PostgreSQL with pgvector, Langfuse, TypeScript, React, Next.js, Docker, Azure.
 
